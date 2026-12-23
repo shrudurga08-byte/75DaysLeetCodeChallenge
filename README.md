@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0231-power-of-two) |
 | [0394-decode-string](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0394-decode-string) |
 ## Design
 |  |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0062-unique-paths) |
 | [0204-count-primes](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0231-power-of-two) |
 | [1137-n-th-tribonacci-number](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Memoization
@@ -404,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0338-counting-bits) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 ## Trie

@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1672-richest-customer-wealth) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1732-find-the-highest-altitude) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0735-asteroid-collision) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2352-equal-row-and-column-pairs](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/2390-removing-stars-from-a-string) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0231-power-of-two) |
 | [0394-decode-string](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0394-decode-string) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Design
 |  |
 | ------- |
@@ -242,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0649-dota2-senate) |
 | [0918-maximum-sum-circular-subarray](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0933-number-of-recent-calls) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Data Stream
 |  |
 | ------- |
@@ -396,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0231-power-of-two) |
 | [1137-n-th-tribonacci-number](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Memoization
 |  |
 | ------- |

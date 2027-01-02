@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0746-min-cost-climbing-stairs) |
 | [0875-koko-eating-bananas](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0918-maximum-sum-circular-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0994-rotting-oranges) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0242-valid-anagram) |
 | [0435-non-overlapping-intervals](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0912-sort-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1268-search-suggestions-system](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1268-search-suggestions-system) |
 | [1657-determine-if-two-strings-are-close](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1657-determine-if-two-strings-are-close) |
@@ -365,11 +367,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0215-kth-largest-element-in-an-array) |
+| [0912-sort-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0918-maximum-sum-circular-subarray) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0215-kth-largest-element-in-an-array) |
+| [0912-sort-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 | [1268-search-suggestions-system](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/1268-search-suggestions-system) |
 | [2336-smallest-number-in-infinite-set](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/2336-smallest-number-in-infinite-set) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -467,4 +471,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shrudurga08-byte/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
